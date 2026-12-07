@@ -1,15 +1,107 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
   <title>Pokémon Battle</title>
-  <link rel="stylesheet" href="./style.css">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <h1>Pokémon Battle</h1>
 
-  <script src="./script.js"></script>
+  <main class="arena">
+
+    <header>
+
+      <h1>Pokémon Battle</h1>
+
+      <p>Elige dos Pokémon y prepárate para la batalla.</p>
+    </header>
+
+
+    <section class="luchadores" aria-label="Jugadores">
+
+      <article class="jugador">
+
+        <p class="etiqueta">JUGADOR 01</p>
+
+        <label for="buscador-1">
+          Busca tu Pokémon
+        </label>
+
+        <input
+          id="buscador-1"
+          type="search"
+          placeholder="Ej. pikachu"
+          autocomplete="off"
+        >
+
+        <p class="estado" aria-live="polite"></p>
+
+        <ul
+          class="sugerencias"
+          aria-label="Sugerencias del jugador 1"
+        ></ul>
+
+        <div class="pokemon"></div>
+
+      </article>
+
+
+      <div class="vs" aria-hidden="true">VS</div>
+
+
+      <article class="jugador">
+
+        <p class="etiqueta">JUGADOR 02</p>
+
+        <label for="buscador-2">
+          Busca tu Pokémon
+        </label>
+
+        <input
+          id="buscador-2"
+          type="search"
+          placeholder="Ej. charmander"
+          autocomplete="off"
+        >
+
+        <p class="estado" aria-live="polite"></p>
+
+        <ul
+          class="sugerencias"
+          aria-label="Sugerencias del jugador 2"
+        ></ul>
+
+        <div class="pokemon"></div>
+
+      </article>
+
+    </section>
+
+
+    <section class="resultado" aria-live="polite">
+
+      <p id="mensaje">
+        Selecciona un Pokémon para cada jugador.
+      </p>
+
+      <button id="reiniciar" type="button" hidden>
+        Jugar de nuevo
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
 </body>
 </html>
