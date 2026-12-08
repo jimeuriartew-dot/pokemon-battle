@@ -161,7 +161,7 @@ input:focus {
   outline-offset: 2px;
 }
 
-/* Estilo general de los botones */
+/* Estilo general de los botones, y el cursor pointer para que salga la mano en un botón clickeable */
 button {
   padding: 12px 15px;
 
@@ -173,7 +173,7 @@ button {
 
   font: inherit;
   font-weight: 900;
-  cursor: pointer;
+  cursor: pointer; 
 
   transition:
     background-color 0.2s,

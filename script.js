@@ -150,7 +150,7 @@ paneles.forEach((panel, indice) => {
   });
 });
 
-// 5. Batalla: el daño se calcula en JavaScript, sin otra llamada.
+// 5. Batalla: el daño se calcula en esta función, sin otra llamada al api
 function atacar(atacante, movimiento) {
   if (fase !== "batalla") return;
   const rival = 1 - atacante;
@@ -167,7 +167,7 @@ function atacar(atacante, movimiento) {
 
 function reiniciarJuego() {
   fase = "seleccion";
-  jugadores.fill(null);
+  jugadores.fill(null); 
   paneles.forEach((panel, indice) => {
     versiones[indice]++;
     clearTimeout(temporizadores[indice]);
