@@ -19,7 +19,7 @@ async function obtenerPokemon(nombre) {
   return datos;
 }
 
-// 2. Estado de los jugadores y de la partida.
+//  Estado de los jugadores y de la partida.
 const jugadores = [null, null];
 const paneles = [...document.querySelectorAll(".jugador")];
 const mensaje = document.querySelector("#mensaje");
@@ -28,7 +28,7 @@ let fase = "seleccion";
 const temporizadores = [null, null];
 const versiones = [0, 0];
 
-// 3. Funciones para mostrar información en la página.
+//  Funciones para mostrar información en la página.
 function mostrarSugerencias(indice, resultados) {
   const lista = paneles[indice].querySelector(".sugerencias");
   lista.replaceChildren();
@@ -81,7 +81,7 @@ function actualizarInterfaz() {
   });
 }
 
-// 4. Búsqueda y selección.
+//  Búsqueda y selección.
 async function buscarPokemon(indice, texto, version) {
   const estado = paneles[indice].querySelector(".estado");
   estado.textContent = "Buscando Pokémon...";
@@ -145,12 +145,12 @@ paneles.forEach((panel, indice) => {
     mostrarSugerencias(indice, []);
     panel.querySelector(".estado").textContent = "";
     if (!texto) return;
-    // Debounce: esperamos 300 ms desde la última tecla.
-    temporizadores[indice] = setTimeout(() => buscarPokemon(indice, texto, version), 300);
+    // Debounce: esperamos 400 ms desde la última tecla.
+    temporizadores[indice] = setTimeout(() => buscarPokemon(indice, texto, version), 400);
   });
 });
 
-// 5. Batalla: el daño se calcula en esta función, sin otra llamada al api
+// Batalla: el daño se calcula en esta función, sin otra llamada al api
 function atacar(atacante, movimiento) {
   if (fase !== "batalla") return;
   const rival = 1 - atacante;
