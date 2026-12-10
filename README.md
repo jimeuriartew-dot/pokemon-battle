@@ -2,7 +2,7 @@
 
 🎮 **Live URL aquí:** [Abrir Pokémon Battle](https://jimeuriartew-dot.github.io/pokemon-battle/)
 Pokémon Battle es un juego web para dos jugadores. Cada jugador busca y selecciona un Pokémon; cuando ambos están listos, pueden usar sus movimientos para reducir la vida del rival. Gana quien lleve los puntos de vida del otro Pokémon a cero.
-
+**Video Youtube** [Video y desafíos](https://youtu.be/GxsxzhLf_qw)
 ## Cómo jugar
 
 1. Escribí el nombre de un Pokémon en el buscador del jugador 1 y seleccioná una sugerencia.
